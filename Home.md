@@ -1,4 +1,4 @@
 Welcome to the Documentation wiki!
 
 Quicklinks:
-Designentscheidungen
+[Designentscheidungen](https://github.com/KompBasierte1718/Documentation/wiki/Designentscheidungen)
